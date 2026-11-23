@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apk": "https://raw.githubusercontent.com/spolonSP/mwywhoypkyfngq/main/fredtv/FredTV.apk",
-  "notes": "Opção Atualizar app no menu Funções. Seta para a esquerda na lista leva ao botão Favoritos."
+  "notes": "Corrige o app fechando sozinho em canais DASH (.mpd) e passa a tocar esses canais."
 }
