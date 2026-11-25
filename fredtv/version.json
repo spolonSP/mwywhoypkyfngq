@@ -1,6 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apk": "https://raw.githubusercontent.com/spolonSP/mwywhoypkyfngq/main/fredtv/FredTV.apk",
-  "notes": "Corrige o app fechando sozinho em canais DASH (.mpd) e passa a tocar esses canais."
+  "sha256": "8b274d858b0dbdfcaacfee78a216e6421bb319547cf4018e0db382aa768a04e2",
+  "notes": "Versão oficial assinada. Atualizações conferidas por impressão digital."
 }
