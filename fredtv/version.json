@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.8.1",
   "apk": "https://raw.githubusercontent.com/spolonSP/mwywhoypkyfngq/main/fredtv/FredTV.apk",
-  "sha256": "c0d92d83cfe4c1075042514b20102f53cc63980f7c4410da2c52f1ca789dfe95",
-  "notes": "Visual novo: MENU com TV, Filmes e Séries, categorias de canais, barra do player com letreiro."
+  "sha256": "b2420b5f9f4e149447996bca42660c4ffe157d22e85957cb60c4a9808d04ad5e",
+  "notes": "Desenhos do MENU centralizados."
 }
