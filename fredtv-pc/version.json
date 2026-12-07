@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "asar": "https://raw.githubusercontent.com/spolonSP/mwywhoypkyfngq/main/fredtv-pc/app.asar",
-  "sha256": "5c7c0203c8461a30def14ed50161794e98f9ed692cc6fc7b409ecce02bb89c19",
-  "notes": "Tela nova igual à da TV: MENU com TV, Filmes e Séries, categorias e botão ATUALIZAR APP."
+  "sha256": "1290c48443004eae252c0b53e47811b42d343421fa5e57d7a10eb865db55ccd3",
+  "notes": "Canais do YouTube (vídeos e lives) e número fixo dos canais."
 }
