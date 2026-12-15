@@ -1,6 +1,6 @@
 {
-  "version": "2.1.1",
+  "version": "2.1.2",
   "asar": "https://raw.githubusercontent.com/spolonSP/mwywhoypkyfngq/main/fredtv-pc/app.asar",
-  "sha256": "bec10183772553a0c53cbec3b50c2d499be5fab1a1ed8c4b6fb987b7eda2ac27",
-  "notes": "Canais feitos de vídeo recomeçam sozinhos no fim; vídeos do Google Drive; categoria Shows."
+  "sha256": "3248c25f097d37307281be4ab065477d2d067018d627d1f1178968bca3401560",
+  "notes": "Barra do player nova (compacta), sem AO VIVO; linha de tempo nos vídeos com mouse e setas de 5 segundos."
 }

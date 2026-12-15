@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.9.1",
+  "versionCode": 14,
+  "versionName": "1.9.2",
   "apk": "https://raw.githubusercontent.com/spolonSP/mwywhoypkyfngq/main/fredtv/FredTV.apk",
-  "sha256": "c31abde9bda596a92ab9954722d1b3dc0e06ba3af6b03ed6c27974c649722a83",
-  "notes": "Canais feitos de vídeo recomeçam sozinhos no fim; vídeos do Google Drive; categoria Shows."
+  "sha256": "dd1a2d84d9b7ae5dd42861fa36c097f7639996f656c6313a58c7eedfba888962",
+  "notes": "Barra do player nova (compacta), sem AO VIVO; linha de tempo nos vídeos com mouse e setas de 5 segundos."
 }
