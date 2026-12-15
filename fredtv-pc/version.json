@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "asar": "https://raw.githubusercontent.com/spolonSP/mwywhoypkyfngq/main/fredtv-pc/app.asar",
-  "sha256": "1290c48443004eae252c0b53e47811b42d343421fa5e57d7a10eb865db55ccd3",
-  "notes": "Canais do YouTube (vídeos e lives) e número fixo dos canais."
+  "sha256": "bec10183772553a0c53cbec3b50c2d499be5fab1a1ed8c4b6fb987b7eda2ac27",
+  "notes": "Canais feitos de vídeo recomeçam sozinhos no fim; vídeos do Google Drive; categoria Shows."
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.9.0",
+  "versionCode": 13,
+  "versionName": "1.9.1",
   "apk": "https://raw.githubusercontent.com/spolonSP/mwywhoypkyfngq/main/fredtv/FredTV.apk",
-  "sha256": "3196e81494b9193d6cc39e3fc29019696f296d2683712b6f95d384d121e04a56",
-  "notes": "Canais do YouTube (vídeos e lives) e número fixo dos canais."
+  "sha256": "c31abde9bda596a92ab9954722d1b3dc0e06ba3af6b03ed6c27974c649722a83",
+  "notes": "Canais feitos de vídeo recomeçam sozinhos no fim; vídeos do Google Drive; categoria Shows."
 }
