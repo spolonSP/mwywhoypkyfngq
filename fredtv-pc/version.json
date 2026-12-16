@@ -1,6 +1,6 @@
 {
-  "version": "2.1.2",
+  "version": "2.1.3",
   "asar": "https://raw.githubusercontent.com/spolonSP/mwywhoypkyfngq/main/fredtv-pc/app.asar",
-  "sha256": "3248c25f097d37307281be4ab065477d2d067018d627d1f1178968bca3401560",
-  "notes": "Barra do player nova (compacta), sem AO VIVO; linha de tempo nos vídeos com mouse e setas de 5 segundos."
+  "sha256": "73cd2d81d81b42fbb65fdd95ace21980be5fbae70fa0b5ffa43fd1fbbc817f31",
+  "notes": "Legendas nos vídeos: botão ☰ escolhe até 2 legendas (português e idioma original) e ajuste fino de sincronia."
 }
